@@ -1,0 +1,158 @@
+import React from "react";
+
+export default function MoonFrogSite() {
+  const CONTRACT_ADDRESS = "0xYourContractAddressHere";
+  const PANCAKESWAP_LINK = `https://pancakeswap.finance/swap?outputCurrency=${CONTRACT_ADDRESS}`;
+  const TELEGRAM = "https://t.me/YourChannel";
+  const X_LINK = "https://x.com/YourHandle";
+
+  return (
+    <main className="min-h-screen bg-gradient-to-b from-slate-900 via-purple-900 to-black text-slate-100">
+      <header className="max-w-6xl mx-auto px-6 py-8 flex items-center justify-between">
+        <div className="flex items-center gap-3">
+          <div className="w-12 h-12 rounded-full bg-gradient-to-br from-green-400 to-emerald-600 flex items-center justify-center shadow-2xl">
+            <svg
+              width="34"
+              height="34"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              role="img"
+              aria-label="MoonFrog logo"
+            >
+              <circle cx="12" cy="12" r="11" fill="#0f172a" stroke="#34D399" strokeWidth="1" />
+              <path d="M7 15c1.5-3 5-3 6 0" stroke="#D1FAE5" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+              <circle cx="9.5" cy="9.5" r="0.8" fill="#D1FAE5" />
+              <circle cx="14.5" cy="9.5" r="0.8" fill="#D1FAE5" />
+            </svg>
+          </div>
+          <div>
+            <h1 className="text-xl font-extrabold tracking-tight">MoonFrog</h1>
+            <p className="text-xs text-slate-400">Fair Launch • 420B Supply • Memes & Community</p>
+          </div>
+        </div>
+        <nav className="flex items-center gap-3">
+          <a href="#tokenomics" className="text-sm hover:underline">Tokenomics</a>
+          <a href="#roadmap" className="text-sm hover:underline">Roadmap</a>
+          <a
+            href={PANCAKESWAP_LINK}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="ml-3 inline-flex items-center gap-2 bg-emerald-500 text-black px-3 py-2 rounded-lg font-semibold shadow-lg"
+          >
+            Buy
+          </a>
+        </nav>
+      </header>
+
+      {/* Hero Section */}
+      <section className="max-w-4xl mx-auto px-6 pt-12 text-center">
+        <h2 className="text-4xl md:text-5xl font-extrabold leading-tight">QUAK YOUR WAY TO THE MOON</h2>
+        <p className="mt-4 text-slate-300 leading-relaxed">MoonFrog is a community-first memecoin on BSC. Fair launch, transparent moves, memetic energy. Join the FrogArmy.</p>
+        <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a
+            href={PANCAKESWAP_LINK}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 bg-emerald-400 text-black px-5 py-3 rounded-2xl font-bold shadow-xl"
+          >
+            Buy on PancakeSwap
+          </a>
+          <a
+            href={`https://bscscan.com/address/${CONTRACT_ADDRESS}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 border border-slate-700 px-4 py-3 rounded-2xl text-sm"
+          >
+            Contract on BscScan
+          </a>
+        </div>
+      </section>
+
+      {/* Tokenomics Section */}
+      <section id="tokenomics" className="max-w-4xl mx-auto px-6 mt-12">
+        <div className="bg-gradient-to-b from-slate-900/40 to-transparent p-6 rounded-2xl">
+          <h3 className="text-2xl font-bold">Tokenomics</h3>
+          <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="p-4 bg-slate-800/30 rounded-lg">
+              <p className="text-slate-300">Total Supply</p>
+              <p className="text-xl font-extrabold">420,000,000,000</p>
+              <p className="mt-2 text-slate-300">Burned: 210,000,000,000 🔥</p>
+              <p className="mt-1 text-slate-300">Circulating: 200,000,000,000</p>
+            </div>
+            <div className="p-4 bg-slate-800/30 rounded-lg">
+              <p className="text-slate-300">Distribution</p>
+              <ul className="mt-2 text-slate-300 list-disc list-inside">
+                <li>90% Liquidity (locked)</li>
+                <li>10% Treasury - 10% of the tokens are reserved for the treasury to sustainably fund development, marketing, and community initiatives. This ensures the long-term stability and growth of the project – transparent and in the best interest of all holders.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Circulation Stats Section */}
+      <section className="max-w-4xl mx-auto px-6 mt-10 grid grid-cols-1 sm:grid-cols-3 gap-6">
+        <div className="p-6 bg-slate-800/40 rounded-2xl shadow-inner">
+          <h3 className="text-lg font-semibold">Supply</h3>
+          <p className="mt-2 text-slate-300">420,000,000,000</p>
+        </div>
+        <div className="p-6 bg-slate-800/40 rounded-2xl shadow-inner">
+          <h3 className="text-lg font-semibold">Burned</h3>
+          <p className="mt-2 text-slate-300">210,000,000,000 🔥</p>
+        </div>
+        <div className="p-6 bg-slate-800/40 rounded-2xl shadow-inner">
+          <h3 className="text-lg font-semibold">In Circulation</h3>
+          <p className="mt-2 text-slate-300">200,000,000,000</p>
+        </div>
+      </section>
+
+      {/* Roadmap Section */}
+      <section id="roadmap" className="max-w-4xl mx-auto px-6 mt-12">
+        <div className="p-6 rounded-2xl bg-gradient-to-r from-purple-900/40 to-slate-900/30">
+          <h3 className="text-2xl font-bold">Roadmap (Simple)</h3>
+          <ol className="mt-4 list-decimal list-inside text-slate-200">
+            <li>Launch & add liquidity on PancakeSwap</li>
+            <li>Grow community on platforms</li>
+            <li>Listings & meme campaigns</li>
+            <li>Expand, DAO & cross-chain</li>
+          </ol>
+        </div>
+      </section>
+
+      {/* Footer / Join Section */}
+      <section className="max-w-4xl mx-auto px-6 mt-10">
+        <div className="p-6 rounded-2xl bg-slate-800/30 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div>
+            <h4 className="text-lg font-bold">Join the FrogArmy</h4>
+            <p className="text-slate-300 mt-1">Be part of the memeforce and spread the memes — together we hop to the moon.</p>
+          </div>
+          <div className="flex gap-3">
+            <a
+              href={TELEGRAM}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-4 py-2 rounded-xl bg-slate-700/60 hover:bg-slate-700"
+            >
+              Chat
+            </a>
+            <a
+              href={X_LINK}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-4 py-2 rounded-xl bg-slate-700/60 hover:bg-slate-700"
+            >
+              Socials
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="mt-12 py-8 border-t border-slate-800 text-center">
+        <p className="text-slate-400 text-sm">© {new Date().getFullYear()} MoonFrog — For fun & community. Not financial advice.</p>
+      </footer>
+
+    </main>
+  );
+}
